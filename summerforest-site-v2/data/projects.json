@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Sample Project One",
+    "description": "첫번째 샘플 프로젝트 설명입니다.",
+    "year": "2025",
+    "image": "/uploads/sample1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Sample Project Two",
+    "description": "두번째 샘플 프로젝트 설명입니다.",
+    "year": "2025",
+    "image": "/uploads/sample2.jpg"
+  }
+]
